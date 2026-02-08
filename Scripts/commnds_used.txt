@@ -1,0 +1,27 @@
+Commands Used in MFA Assignment
+-------------------------------
+
+1. Activate conda environment
+conda activate aligner
+
+2. Navigate to project directory
+D:
+cd ltrc_Assignment\Assignment
+
+3. Download acoustic model (if required)
+mfa model download acoustic english_us_arpa
+
+4. Download G2P model
+mfa model download g2p english_us_arpa
+
+5. Generate pronunciation dictionary using G2P
+mfa g2p corpus english_us_arpa g2p_dict.txt
+
+6. Perform forced alignment
+mfa align corpus g2p_dict.txt english_us_arpa output
+
+7. Validate corpus (optional check)
+mfa validate corpus english_us_arpa
+
+8. Open Praat for visualization
+(Praat GUI used to open .wav and .TextGrid files)
